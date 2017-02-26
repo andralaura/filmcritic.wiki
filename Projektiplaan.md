@@ -29,6 +29,7 @@ Neid rolle tuleb pigem võtta kui vastavate inimeste vastutusalasid. Teistelt ab
 * Andmebaasi andmete esitamine (sh. JOIN lause)
 * Agregeeritud andmete esitamine
 * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
+* Mitmekeelne kasutajaliides
 
 **Etapp 3**
 
@@ -38,9 +39,16 @@ Neid rolle tuleb pigem võtta kui vastavate inimeste vastutusalasid. Teistelt ab
 * Meeldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna
 * CDN failide test
 * Autentimine (Facebook jne)
+* AJAX kasutamine
+* Autoriseerimine
 
 **Etapp 4**
 
+* Veebilehe sisu esitamine kaardil
+* Võrguühenduseta kasutatav
+* XML-põhiste keelte kooskasutus
+* Pangalingi kasutamine
+* Andmete surumine
 * Autentimine (ID-kaart)
 
 **Etapp 5**
