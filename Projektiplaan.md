@@ -21,3 +21,35 @@ MySQL, PHP, HTML, JavaScript, CSS
 Neid rolle tuleb pigem võtta kui vastavate inimeste vastutusalasid. Teistelt abi küsimine ja ettepanekute tegemine on oodatav. Iga meeskonnaliikme soovib kõigi kasutatavate tehnoloogiatega vähemalt natukenegi kokku puutuda.
 
 # Esialgne tööülesannete jaotus
+
+**Etapp 2**
+
+* Rakenduse ülesseadmine testkeskkonda
+* Andmete salvestamine andmebaasi
+* Andmebaasi andmete esitamine (sh. JOIN lause)
+* Agregeeritud andmete esitamine
+* Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
+
+**Etapp 3**
+
+* Leheosade hilisem laadimine
+* Interaktiivne ehk rakendusesisene abiinfo
+* AJAX viited
+* Meeldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna
+* CDN failide test
+* Autentimine (Facebook jne)
+
+**Etapp 4**
+
+* Autentimine (ID-kaart)
+
+**Etapp 5**
+
+* Päringute arvu ja mahu piiramine
+
+**Etapp 6**
+
+* Automaattestid
+* Jõudlustestid
+
+**Etapp 7**
