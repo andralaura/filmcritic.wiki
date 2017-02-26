@@ -19,6 +19,8 @@ MySQL, PHP, HTML, JavaScript, CSS
 
 Neid rolle tuleb pigem võtta kui vastavate inimeste vastutusalasid. Teistelt abi küsimine ja ettepanekute tegemine on oodatav. Iga meeskonnaliikme soovib kõigi kasutatavate tehnoloogiatega vähemalt natukenegi kokku puutuda.
 
+Algul eksperimenteerime ilma juhita. Igaüks tegeleb projektiga oma kodus ning suhtleme neti teel (kohtume praktikumides). Eeldatavalt panustame kõik projekti sama palju aega. 
+
 # Esialgne tööülesannete jaotus
 
 **Etapp 2**
