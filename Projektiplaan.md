@@ -13,10 +13,8 @@ MySQL, PHP, HTML, JavaScript, CSS
     * Keskendub rohkem loogikale.
     * Kirjutab peamiselt PHP-d.
 * Andra Laura Meeksa
-    * Tegeleb andmebaasiga.
-    * MySQL
-    * Hoolitseb wiki eest.
-    * Versioonihaldusesse puutuv
+    * Tegeleb andmebaasiga (MySQL)
+    * Giti eest vastutamine, Wiki
 
 Neid rolle tuleb pigem võtta kui vastavate inimeste vastutusalasid. Teistelt abi küsimine ja ettepanekute tegemine on oodatav. Iga meeskonnaliikme soovib kõigi kasutatavate tehnoloogiatega vähemalt natukenegi kokku puutuda.
 
@@ -61,3 +59,5 @@ Neid rolle tuleb pigem võtta kui vastavate inimeste vastutusalasid. Teistelt ab
 * Jõudlustestid
 
 **Etapp 7**
+
+* Vigade parandamine
