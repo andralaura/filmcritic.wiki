@@ -5,3 +5,5 @@
 #Etapid:
 
 **[Etapp 1](https://github.com/andralaura/filmcritic/wiki/Etapp-1)**
+
+**[Etapp 2](https://github.com/andralaura/filmcritic/wiki/Etapp-2)**
