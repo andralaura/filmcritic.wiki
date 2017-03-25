@@ -1,1 +1,1 @@
-3. etapp
+## Etapil esitatud võtted:
