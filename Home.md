@@ -13,3 +13,5 @@
 **[Etapp 4](https://github.com/andralaura/filmcritic/wiki/Etapp-4)**
 
 **[Etapp 5](https://github.com/andralaura/filmcritic/wiki/Etapp-5)**
+
+**[Etapp 6](https://github.com/andralaura/filmcritic/wiki/Etapp-6)**
